@@ -9,14 +9,23 @@ This page highlights selected publications that reflect my current research dire
 
 ## Featured publications
 
-### An operational target trial simulation framework for clinical information using electronic health records
-**Yanfei Wang, Yi Guo, Yongqiu Li, Tuo Lin.** 2026. *npj Digital Medicine*.  
-An operational framework for reconstructing clinically meaningful target trial objects from routine EHR data, with emphasis on action reconstruction, decision-time alignment, and empirical support.  
-[DOI](https://www.nature.com/articles/s41746-026-02563-z) | [Code](https://github.com/yanfei-hub/EHR-Target-Trail-Emulation)
+### Structural requirements for intelligent clinical digital twins in feedback-driven care
+
+**Yanfei Wang, Glenn E. Smith, Gloria P. Lipori, Ramon C. Sun, Elizabeth A. Shenkman, Mei Liu, Yonghui Wu, and Yi Guo.** 2026. *npj Health Systems*, 3, 83. Perspective.
+
+A digital twin may influence which tests a clinician orders and therefore which observations the model receives next. We examine what this feedback means for models intended to compare care strategies and how those models should be evaluated for a specific clinical decision. [Paper](https://doi.org/10.1038/s44401-026-00143-7)
+
+### An operational target trial emulation framework for causal inference using electronic health record data
+
+**Yanfei Wang, Yongqiu Li, Tuo Lin, and Yi Guo.** 2026. *npj Digital Medicine*, 9, 424. Perspective.
+
+We describe how to translate a target trial protocol into an EHR study by reconstructing treatment decisions, aligning the start of follow-up with those decisions, and assessing which comparisons the observed care patterns support. [Paper](https://doi.org/10.1038/s41746-026-02563-z) | [Code](https://github.com/yanfei-hub/EHR-Target-Trail-Emulation)
 
 ### Integration of Genetic and Imaging Data for Alzheimer's Disease Diagnosis and Interpretation
-**Wang Y., Wang Q., Zhou M., et al.** 2025. *Advanced Science*, 12(41), e07629.  
-A multimodal framework integrating genetic and imaging information for Alzheimer’s disease diagnosis and interpretation.
+
+**Yanfei Wang, Qing Wang, Minghao Zhou, Jialu Liang, Lei You, Breton Asken, Xiaobo Zhou, and Qianqian Song.** 2025. *Advanced Science*, 12(41), e07629.
+
+We developed AlzCLIP to learn a shared representation of genetic variants and brain MRI features. The study examines how the two sources of information contribute to Alzheimer's disease classification and which genetic and imaging features the model associates with disease. [Paper](https://doi.org/10.1002/advs.202507629)
 
 ### A real-world cohort study of immune-related adverse events in patients receiving immune checkpoint inhibitors
 **Wang Y., Guo Y., Tan A. C., et al.** 2025. *npj Precision Oncology*, 9(1), 346.  
