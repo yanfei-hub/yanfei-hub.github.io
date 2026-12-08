@@ -7,27 +7,19 @@ redirect_from:
   - /about.html
 ---
 
-I am an Assistant Scientist at the University of Florida, working on causal inference, target trial emulation, and longitudinal clinical modeling using electronic health records and other real-world healthcare data.
+I am an Assistant Scientist in the Department of Health Outcomes and Biomedical Informatics at the University of Florida. My research began with a question about how we describe a patient's condition from the measurements we have. In knee osteoarthritis, I used a recurrent neural network to study what changes across a series of X-rays could tell us about future disease severity. In Alzheimer's disease, my colleagues and I developed AlzCLIP to learn from genetic profiles and brain MRI together. Both projects shaped how I think about patient state: what we can learn about a person depends on what we measure and when we measure it.
 
-My research focuses on how to turn routine clinical data into decision-relevant evidence without pretending that observational data behave like clean randomized trials. I develop methods that make treatment strategies, patient histories, and empirical support more explicit in longitudinal analysis.
+That question takes on a different meaning when a patient and clinician have to choose a treatment. Consider someone whose cancer immunotherapy was stopped because of toxicity. Whether the patient has recovered matters to the decision to restart. It also matters when we look back at the medical records: patients who recovered may have been more likely to restart and may already have had a better prognosis. To learn what restarting might change, we need to reconstruct how patients were doing when the choice was made.
 
-## What I work on
+This is where my work on deep learning connects to causal inference. I study how to recover clinically important details, such as functional status and recovery from toxicity, from notes and structured records. I use target trial emulation to define the treatment options and compare outcomes from the point when patients faced that choice. I also ask whether patients with similar histories actually received both options often enough for the comparison to be informative.
 
-### Target trial emulation
-I design frameworks for reconstructing clinically meaningful treatment comparisons from routine EHR data, including treatment initiation, switching, add-on therapy, and delayed treatment effects.
-
-### Longitudinal treatment strategies
-I study how to define and evaluate treatment histories when care evolves over time, with emphasis on decision-time alignment, sustained exposure, and support-aware comparisons.
-
-### Bias-aware real-world evidence
-My work also focuses on confounding, censoring, irregular observation, and support limitations, with the goal of producing evidence that is more transparent about what the data can and cannot support.
+A treatment decision is rarely the last one. By the next visit, symptoms may have changed, a new scan may be available, and the previous treatment may have shaped both. This is why I want to build clinical digital twins. My goal is a patient model that can take in that new information, revisit the treatment options, and show when the evidence is too thin to favor one course over another.
 
 ## Featured work
 
-**Operational target trial emulation using EHR data**  
-A recent line of work develops an operational framework for reconstructing treatment action from clinical records, aligning follow-up with decision time, and restricting evaluation to empirically supported regions of the data.
-
-[Read more in Research](/research/)
+- [AlzCLIP: learning from genetic profiles and brain MRI](https://doi.org/10.1002/advs.202507629), *Advanced Science*, 2025
+- [An operational framework for target trial emulation with electronic health records](https://doi.org/10.1038/s41746-026-02563-z), *npj Digital Medicine*, 2026
+- [Structural requirements for clinical digital twins in feedback-driven care](https://doi.org/10.1038/s44401-026-00143-7), *npj Health Systems*, 2026
 
 ## Explore
 
