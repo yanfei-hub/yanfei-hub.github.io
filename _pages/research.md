@@ -5,7 +5,9 @@ permalink: /research/
 author_profile: true
 ---
 
-My research focuses on causal inference, target trial emulation, and longitudinal clinical modeling using electronic health records and other real-world healthcare data. I build methodological frameworks that aim to make longitudinal clinical data more useful for real treatment decisions, while being explicit about support, bias, censoring, and the structure of routine care.
+I develop methods for studying treatment decisions that recur over the course of illness. One example is the choice between restarting an immune checkpoint inhibitor and beginning another systemic therapy. At that visit, the reason for stopping the earlier course, the patient's functional status, and recovery from toxicity all matter. Some of this information may appear only in notes. I am studying how to recover it from the record as it stood before the next treatment began.
+
+This problem brings together three parts of my research. Multimodal deep learning helps characterize the patient at the decision point. Target trial emulation defines who faced the choice, which strategies to compare, and when follow-up begins. Policy learning asks whether the preferred strategy might change with the patient's history. Across all three, I examine where patients with comparable histories actually received different treatments. That distinction matters when deciding how much weight to give a model's estimate for the patient in front of us.
 
 ## Featured research directions
 
