@@ -11,7 +11,7 @@ A PDF version is available here: [Yanfei Wang CV](/files/Yanfei_Wang_CV.pdf)
 
 ## Professional profile
 
-I am an Assistant Scientist whose work sits at the intersection of causal inference, longitudinal clinical modeling, and real-world healthcare data. My research focuses on building decision-relevant methodological frameworks for electronic health records and claims data, with particular emphasis on treatment strategies, disease progression, and clinically interpretable evidence generation.
+I am an Assistant Scientist in biomedical informatics at the University of Florida. My background is in deep learning for longitudinal and multimodal biomedical data, including recurrent models of disease progression and contrastive learning with genetic and imaging data. My current research combines patient-state modeling with causal inference to evaluate treatment strategies using electronic health records and claims. I am particularly interested in how clinical digital twins can update those comparisons as a patient's condition changes.
 
 ## Selected highlights
 
@@ -54,7 +54,7 @@ My work spans oncology, cardiovascular safety, neurodegeneration, chronic diseas
 
 - **PhD in Biomedical Informatics**, University of Texas Health Center Houston, 2019 to 2023
 - **Master of Statistics**, George Washington University, 2016 to 2018
-- **Bachelor of Mathematics**, University of Colorado Denver, 2011 to 2015
+- **B.S. in Economics and B.S. in Mathematics**, University of Colorado Denver, 2011 to 2015
 
 ## Professional service
 
